@@ -12,11 +12,7 @@
 ### 3.- interfaz gráfica.
    - Se incluye una interfaz gráfica para la selección del sensor. Cada elemento gráfico de los sensores (display o barra de progreso) se actualiza constantemente y se muestra el valor del sensor y el **día y la hora de la medición**.
 
-### 4.- Mostrar resultado de la suma de números qué ingresó el usuario.
-   - Se toma el resultado de la suma de las localidades pares y se suman los valores recién agregados a las localidades 21 a 24.
-   - Se imprime el resultado en la pantalla OLED.
-
-### 5.- WIA.
+### 4.- WIA.
    - Todos los valores son publicados en una aplicación dentro de WIA (wia.io) y se actualizan cada 10 segundos en un elemento gráfico.
 
 ### Diagrama de conexiones empleado.
