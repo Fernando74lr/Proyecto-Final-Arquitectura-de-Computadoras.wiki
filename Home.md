@@ -10,7 +10,7 @@
    - La lectura de cada sensor aparece en una pantalla OLED, además de en la interfaz propia del proyecto.
 
 ### 3.- Interfaz gráfica.
-   - Se incluye una interfaz gráfica para la selección del sensor. Cada elemento gráfico de los sensores (display o barra de progreso) se actualiza constantemente y se muestra el valor del sensor y el **día y la hora de la medición**.
+   - Se incluye una interfaz gráfica para la selección del sensor. Cada elemento gráfico de los sensores (display o barra de progreso) se actualiza constantemente y se muestra el **valor del sensor** y el **día y la hora de la medición**.
 
 ### 4.- WIA.
    - Todos los valores son publicados en una aplicación dentro de WIA (wia.io) y se actualizan cada 10 segundos en un elemento gráfico.
