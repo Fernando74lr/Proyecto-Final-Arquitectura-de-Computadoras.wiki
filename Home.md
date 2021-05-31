@@ -4,7 +4,7 @@
 ### Este es un programa hecho en varios archivos de Python y ejecutado en una Raspberry Pi con 3 distintos sensores, este proyecto contiene los siguientes puntos:
 
 ### 1.- Lectura de 3 variables físicas diferentes.
-   - Los sensores se comunican por las conexiones GPIO y la pantalla OLED por el protocolo I2C. Las variables a medir puede son: humedad, temperatura y proximidad.
+   - Los sensores se comunican por las conexiones GPIO y la pantalla OLED por el protocolo I2C. Las variables a medir son: humedad, temperatura y proximidad.
 
 ### 2.- Lecturas de los sensores.
    - La lectura de cada sensor aparece en una pantalla OLED, además de en la interfaz propia del proyecto.
