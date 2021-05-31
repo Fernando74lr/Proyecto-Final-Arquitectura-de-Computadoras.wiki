@@ -7,7 +7,7 @@
    - Los sensores se comunican por las conexiones GPIO y la pantalla OLED por el protocolo I2C. Las variables a medir son: humedad, temperatura y luminosidad.
 
 ### 2.- Lecturas de los sensores.
-   - La lectura de cada sensor aparece en una pantalla OLED, además de en la interfaz propia del proyecto.
+   - La lectura de cada sensor aparece en una pantalla OLED, además de en la interfaz propia del proyecto y en las gráficas publicadas en la plataforma de WIA (punto 4).
 
 ### 3.- Interfaz gráfica.
    - Se incluye una interfaz gráfica para la selección del sensor. Cada elemento gráfico de los sensores (display o barra de progreso) se actualiza constantemente y se muestra el **valor del sensor** y el **día y la hora de la medición**.
