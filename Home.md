@@ -15,5 +15,32 @@
 ### 4.- WIA.
    - Todos los valores son publicados en una aplicación dentro de WIA (wia.io) y se actualizan cada 10 segundos en un elemento gráfico.
 
-### Diagrama de conexiones empleado.
+## Diagrama de conexiones empleado.
 **FALTA EL DIAGRAMA**
+
+## Capturas del funcionamiento y conexiones físicas.
+
+### Conexión física.
+Raspberry Pi 4, protoboard, sensor de temperatura y humedad (DHT11), sensor de luminosidad (LDR) y pantalla OLED.
+
+![conexion-fisica](https://raw.githubusercontent.com/Fernando74lr/Proyecto-Final-Arquitectura-de-Computadoras/main/fotos-de-evidencia/conexiones-fisicas.PNG)
+
+### Interfaz gráfica (luz encendida).
+![interfaz-1](https://raw.githubusercontent.com/Fernando74lr/Proyecto-Final-Arquitectura-de-Computadoras/main/fotos-de-evidencia/interfaz.PNG)
+
+### Interfaz gráfica (luz apagada).
+![interfaz-2](https://raw.githubusercontent.com/Fernando74lr/Proyecto-Final-Arquitectura-de-Computadoras/main/fotos-de-evidencia/interfaz-2.PNG)
+
+### Pantalla OLED
+Se muestran los mismos datos que en la interfaz gráfica: luminosidad (sí/no), temperatura (°C) y humedad (%).
+
+![pantalla-oled](https://raw.githubusercontent.com/Fernando74lr/Proyecto-Final-Arquitectura-de-Computadoras/main/fotos-de-evidencia/pantalla-oled.PNG)
+
+### Gráfico de luminosidad.
+![grafico-luminosidad](https://raw.githubusercontent.com/Fernando74lr/Proyecto-Final-Arquitectura-de-Computadoras/main/fotos-de-evidencia/grafico-luminosidad.PNG)
+
+### Gráfico de temperatura.
+![grafico-temperatura](https://raw.githubusercontent.com/Fernando74lr/Proyecto-Final-Arquitectura-de-Computadoras/main/fotos-de-evidencia/grafico-temperatura.PNG)
+
+### Gráfico de humedad.
+![grafico-humedad](https://raw.githubusercontent.com/Fernando74lr/Proyecto-Final-Arquitectura-de-Computadoras/main/fotos-de-evidencia/grafico-humedad.PNG)
