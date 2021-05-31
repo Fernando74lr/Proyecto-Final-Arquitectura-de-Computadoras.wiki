@@ -1,10 +1,10 @@
 # Arquitectura de Computadoras.
 ## Proyecto final.
 ### Link al video demostrativo: **FALTA EL VIDEO**
-### Este es un programa hecho en varios archivos de Python y ejecutado en una Raspberry Pi implementando 3 distintos sensores (humedad, proximidad y temperatura) que contiene los siguientes puntos:
+### Este es un programa hecho en varios archivos de Python y ejecutado en una Raspberry Pi con 3 distintos sensores, este proyecto contiene los siguientes puntos:
 
 ### 1.- Lectura de 3 variables físicas diferentes.
-   - Los sensores se comunican por alguno de los protocolos analizados en la clase (I2C, UART). Las variables a medir puede ser humedad, temperatura, posición (GPS), etc.
+   - Los sensores se comunican por las conexiones GPIO y la pantalla OLED por el protocolo I2C. Las variables a medir puede son: humedad, temperatura y proximidad.
 
 ### 2.- Lecturas de los sensores.
    - La lectura de cada sensor aparece en una pantalla OLED, además de en la interfaz propia del proyecto.
