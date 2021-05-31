@@ -9,7 +9,7 @@
 ### 2.- Lecturas de los sensores.
    - La lectura de cada sensor aparece en una pantalla OLED, además de en la interfaz propia del proyecto.
 
-### 3.- interfaz gráfica.
+### 3.- Interfaz gráfica.
    - Se incluye una interfaz gráfica para la selección del sensor. Cada elemento gráfico de los sensores (display o barra de progreso) se actualiza constantemente y se muestra el valor del sensor y el **día y la hora de la medición**.
 
 ### 4.- WIA.
