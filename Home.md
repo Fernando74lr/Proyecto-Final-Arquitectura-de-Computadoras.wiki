@@ -16,7 +16,7 @@
    - Todos los valores son publicados en una aplicación dentro de WIA (wia.io) y se actualizan cada 10 segundos en un elemento gráfico.
 
 ## Diagrama de conexiones empleado.
-**FALTA EL DIAGRAMA**
+![diagrama](https://raw.githubusercontent.com/Fernando74lr/Proyecto-Final-Arquitectura-de-Computadoras/main/fotos-de-evidencia/diagrama.jpeg)
 
 ## Capturas del funcionamiento y conexiones físicas.
 
