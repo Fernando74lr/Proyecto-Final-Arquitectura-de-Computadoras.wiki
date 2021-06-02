@@ -23,7 +23,7 @@
 ### Conexión física.
 Raspberry Pi 4, protoboard, sensor de temperatura y humedad (DHT11), sensor de luminosidad (LDR) y pantalla OLED.
 
-![conexion-fisica](https://raw.githubusercontent.com/Fernando74lr/Proyecto-Final-Arquitectura-de-Computadoras/main/fotos-de-evidencia/conexiones-fisicas.PNG)
+![conexion-fisica](https://raw.githubusercontent.com/Fernando74lr/Proyecto-Final-Arquitectura-de-Computadoras/main/fotos-de-evidencia/conexion-fisica-2.jpeg)
 
 ### Interfaz gráfica (luz encendida).
 ![interfaz-1](https://raw.githubusercontent.com/Fernando74lr/Proyecto-Final-Arquitectura-de-Computadoras/main/fotos-de-evidencia/interfaz.PNG)
