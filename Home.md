@@ -1,6 +1,6 @@
 # Arquitectura de Computadoras.
 ## Proyecto final.
-### Link al video demostrativo: **FALTA EL VIDEO**
+### [Video demostrativo](https://youtu.be/LEcl5_Vx6CY)
 ### Este es un programa hecho en varios archivos de Python y ejecutado en una Raspberry Pi con 3 distintos sensores, este proyecto contiene los siguientes puntos:
 
 ### 1.- Lectura de 3 variables físicas diferentes.
